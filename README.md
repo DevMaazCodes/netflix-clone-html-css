@@ -29,7 +29,7 @@ Add screenshots of your project here.
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/DevMaazCodes/netflix-clone-html-css
    ```
 
 2. Open the project folder.
